@@ -1,12 +1,19 @@
 {
-  "moduleFileExtensions": ["ts", "js", "json"],
+  "moduleFileExtensions": [
+    "ts",
+    "js",
+    "json"
+  ],
   "preset": "ts-jest",
   "rootDir": ".",
   "testMatch": [
-    "**/+(*.)+(spec).+(ts)$"
+    "**/*.spec.ts"
   ],
   "transformIgnorePatterns": [
-    "node_modules/(?!.*\\.mjs$"
+    "node_modules/(?!.*\\.mjs$)"
   ],
-  "testEnvironment": "node"
+  "testEnvironment": "node",
+  "roots": [
+    "<rootDir>/lib"
+  ]
 }
